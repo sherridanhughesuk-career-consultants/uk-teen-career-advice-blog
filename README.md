@@ -17,23 +17,23 @@ For the complete overview of teen career support, visit the main [career advice 
 
 ## Published & Upcoming Guides
 
-Published articles link directly to their Markdown files in the `blogs/` folder. Guides without a link are planned or awaiting publication.
+Published guides link to their live articles or repository-hosted Markdown files. Guides without a link are planned or awaiting publication.
 
 | # | Guide Title | Focus Area |
 | :--- | :--- | :--- |
-| 01 | How to Choose a Career as a Teenager: A Simple Step-by-Step Guide | Career exploration & planning |
-| 02 | [What Can You Do at 15 to 18 to Get Ready for a Competitive Career?](blogs/what-can-you-do-at-15-to-18-to-get-ready-for-a-competitive-career.md) | Early preparation & skills |
-| 03 | Career Advice for Teenagers in the UK: What to Do and When | UK school year-by-year roadmap |
-| 04 | GCSE and A-Level Choices: How to Pick Subjects That Fit Your Career Goals | Subject selection |
-| 05 | University or Apprenticeship? How to Decide After School | Post-18 pathway comparison |
-| 06 | Level 3, 4 and Degree Apprenticeships Explained Simply | Vocational & degree routes |
-| 07 | How Parents Can Help Their Teenager Choose a Career | Parent support guide |
-| 08 | [Why Is Career Advice Important for Teenagers?](blogs/why-is-career-advice-important-for-teenagers.md) | Benefits of early guidance |
-| 09 | Career Tests for Teens: Do Aptitude and Personality Tests Really Help? | Aptitude & psychometric insights |
-| 10 | Not Sure What Career Suits You? How a Career Assessment Can Help | Self-assessment & strengths |
-| 11 | Do You Need a Career Consultant? What They Do and How to Choose One | Working with specialists |
-| 12 | What Is the Career Design Programme and How Does It Help Teenagers? | Structured career programmes |
-| 13 | Tips for Teens: How to Start Planning Your Career Early | Actionable starter tips |
+| 01 | [How to Choose a Career as a Teenager: A Simple Step-by-Step Guide](https://careerconsultantsuk.blogspot.com/2026/12/how-to-choose-career-as-teenager-simple.html) | Career exploration & planning |
+| 02 | [What Can You Do at 15 to 18 to Get Ready for a Competitive Career?](https://github.com/sherridanhughesuk-career-consultants/uk-teen-career-advice-blog/blob/main/blogs/what-can-you-do-at-15-to-18-to-get-ready-for-a-competitive-career.md) | Early preparation & skills |
+| 03 | [Career Advice for Teenagers in the UK: What to Do and When](https://medium.com/@sherridanhughesuk/career-advice-for-teenagers-in-the-uk-what-to-do-and-when-8c89933a7a24) | UK school year-by-year roadmap |
+| 04 | [GCSE and A-Level Choices: How to Pick Subjects That Fit Your Career Goals](https://sherridanhughes1.substack.com/p/gcse-and-a-level-choices-how-to-pick?r=60rh0v&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true) | Subject selection |
+| 05 | [University or Apprenticeship? How to Decide After School](https://ext-6335339.livejournal.com/5742.html) | Post-18 pathway comparison |
+| 06 | [Level 3, 4 and Degree Apprenticeships Explained Simply](https://sherridanhughes.mystrikingly.com/blog/level-3-4-and-degree-apprenticeships-explained-simply) | Vocational & degree routes |
+| 07 | [How Parents Can Help Their Teenager Choose a Career](https://6b164d332755d.site123.me/blog/how-parents-can-help-their-teenager-choose-a-career) | Parent support guide |
+| 08 | [Why Is Career Advice Important for Teenagers?](https://github.com/sherridanhughesuk-career-consultants/uk-teen-career-advice-blog/blob/main/blogs/why-is-career-advice-important-for-teenagers.md) | Benefits of early guidance |
+| 09 | [Career Tests for Teens: Do Aptitude and Personality Tests Really Help?](https://careerconsultantsuk.blogspot.com/2026/12/career-tests-for-teens-do-aptitude-and.html) | Aptitude & psychometric insights |
+| 10 | [Not Sure What Career Suits You? How a Career Assessment Can Help](https://medium.com/@sherridanhughesuk/not-sure-what-career-suits-you-how-a-career-assessment-can-help-f6ab6c68aa03) | Self-assessment & strengths |
+| 11 | [Do You Need a Career Consultant? What They Do and How to Choose One](https://sherridanhughes1.substack.com/p/do-you-need-a-career-consultant-what?r=60rh0v&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true) | Working with specialists |
+| 12 | [What Is the Career Design Programme and How Does It Help Teenagers?](https://ext-6335339.livejournal.com/5893.html) | Structured career programmes |
+| 13 | [Tips for Teens: How to Start Planning Your Career Early](https://sherridanhughes.mystrikingly.com/blog/tips-for-teens-how-to-start-planning-your-career-early) | Actionable starter tips |
 
 ---
 
