@@ -1,8 +1,4 @@
----
-layout: post
-title: "What Can You Do at 15 to 18 to Get Ready for a Competitive Career?"
-date: 2026-12-07
----
+
 
 Maybe you want to be a doctor, a lawyer, an engineer or a designer. Maybe you have heard that the jobs you are interested in are "really competitive" and you are wondering whether you have a chance.
 
