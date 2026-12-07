@@ -17,16 +17,18 @@ For the complete overview of teen career support, visit the main [career advice 
 
 ## Published & Upcoming Guides
 
+Published articles link directly to their Markdown files in the `blogs/` folder. Guides without a link are planned or awaiting publication.
+
 | # | Guide Title | Focus Area |
 | :--- | :--- | :--- |
 | 01 | How to Choose a Career as a Teenager: A Simple Step-by-Step Guide | Career exploration & planning |
-| 02 | What Can You Do at 15 to 18 to Get Ready for a Competitive Career? | Early preparation & skills |
+| 02 | [What Can You Do at 15 to 18 to Get Ready for a Competitive Career?](blogs/what-can-you-do-at-15-to-18-to-get-ready-for-a-competitive-career.md) | Early preparation & skills |
 | 03 | Career Advice for Teenagers in the UK: What to Do and When | UK school year-by-year roadmap |
 | 04 | GCSE and A-Level Choices: How to Pick Subjects That Fit Your Career Goals | Subject selection |
 | 05 | University or Apprenticeship? How to Decide After School | Post-18 pathway comparison |
 | 06 | Level 3, 4 and Degree Apprenticeships Explained Simply | Vocational & degree routes |
 | 07 | How Parents Can Help Their Teenager Choose a Career | Parent support guide |
-| 08 | Why Is Career Advice Important for Teenagers? | Benefits of early guidance |
+| 08 | [Why Is Career Advice Important for Teenagers?](blogs/why-is-career-advice-important-for-teenagers.md) | Benefits of early guidance |
 | 09 | Career Tests for Teens: Do Aptitude and Personality Tests Really Help? | Aptitude & psychometric insights |
 | 10 | Not Sure What Career Suits You? How a Career Assessment Can Help | Self-assessment & strengths |
 | 11 | Do You Need a Career Consultant? What They Do and How to Choose One | Working with specialists |
@@ -48,7 +50,6 @@ If you or your teenager are looking for structured, individual support alongside
 ## Repository Structure
 
 ```text
-├── _config.yml        # GitHub Pages & site configuration
-├── _posts/            # Published Markdown articles (YYYY-MM-DD-title.md)
-├── drafts/            # Articles currently in review
+├── blogs/             # Blog articles in Markdown format
 └── README.md          # Repository overview and guide index
+```
