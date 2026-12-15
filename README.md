@@ -35,6 +35,7 @@ Published guides link to their live articles or repository-hosted Markdown files
 | 12 | [What Is the Career Design Programme and How Does It Help Teenagers?](https://ext-6335339.livejournal.com/5893.html) | Structured career programmes |
 | 13 | [Tips for Teens: How to Start Planning Your Career Early](https://sherridanhughes.mystrikingly.com/blog/tips-for-teens-how-to-start-planning-your-career-early) | Actionable starter tips |
 | 14 | [Career Advice for Teenagers: How Career Counselling Can Help](https://github.com/sherridanhughesuk-career-consultants/uk-teen-career-advice-blog/blob/main/blogs/career-advice-for-teenagers-how-career-counselling-can-help.md) | Career counselling & decision-making |
+| 15 | [How Career Analysts Help Teenagers Explore Career Options](https://github.com/sherridanhughesuk-career-consultants/uk-teen-career-advice-blog/blob/main/blogs/how-career-analysts-help-teenagers-explore-career-options.md) | Career analysis & career exploration |
 
 ---
 
