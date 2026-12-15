@@ -34,6 +34,7 @@ Published guides link to their live articles or repository-hosted Markdown files
 | 11 | [Do You Need a Career Consultant? What They Do and How to Choose One](https://sherridanhughes1.substack.com/p/do-you-need-a-career-consultant-what?r=60rh0v&utm_campaign=post&utm_medium=web&showWelcomeOnShare=true) | Working with specialists |
 | 12 | [What Is the Career Design Programme and How Does It Help Teenagers?](https://ext-6335339.livejournal.com/5893.html) | Structured career programmes |
 | 13 | [Tips for Teens: How to Start Planning Your Career Early](https://sherridanhughes.mystrikingly.com/blog/tips-for-teens-how-to-start-planning-your-career-early) | Actionable starter tips |
+| 14 | [Career Advice for Teenagers: How Career Counselling Can Help](https://github.com/sherridanhughesuk-career-consultants/uk-teen-career-advice-blog/blob/main/blogs/career-advice-for-teenagers-how-career-counselling-can-help.md) | Career counselling & decision-making |
 
 ---
 
